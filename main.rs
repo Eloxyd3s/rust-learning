@@ -15,4 +15,68 @@ n main(){
     /* The result of those print will be:
         Before:5 
         After:10*/
+    let my_num = 5;  //integer
+    let my_double = 5.99;  //float
+    let my_letter = 'D';  //character
+    let my_bool = true;    //boolean
+    let my_text = "hello";    //string
+
+    /*The way a variable's result is written makes the type of it so for example, a leter is in between '' a chain of character is in between ""  */
+
+    
+    //tho we also can tell explicitlly what type a value should be
+    let my_num: i32 = 5;   //integer
+    let my_double: f64 = 5.99;  //float
+    let my_letter: char = 'D';     //character
+    let my_bool: bool = true;      //boolean
+    let my_text: &str = "Hello";     //string
+
+    //i32 is for integer and f64 is for float number  and  char is for a character bool for a boolean &str for chain of characters
+    //u32 can also be used for numbers
+
+    //i32 is for whole positive and negative numbers
+
+    //u32 is for whole numbers positive or 0
+
+
+    let temperature: i32 = -5;
+    let age: u32 = 25;
+
+    println!("Temperature {}", temperature);
+    println!("Age {}", age);
+
+
+    //f64 is for number containe one or more decimals
+
+    let price: f64 = 19.99;
+    println!("Price is {}€", price);
+
+
+    let myGrade: char = 'B';
+    printlm!("Hello, {}!", name);
+
+
+    let is_logged_in: bool = true;
+    println!("User logged in? {}", is_logged_in);
+
+
+    let name = "John";
+    let age = 28;
+    let is_admin: = false;
+    println!("Name: {}", name);
+    println!("Age: {}", age);
+    println!("Admin: {}", is_admin);
+
+
+    const BIRTHYEAR: i32 = 1980;
+    const MINUTE_PER_HOUR: i32 = 60;
+
+    //on the countrary of a variable a constant must be declared 
+
+    const BIRTHYEAR: i32 = 1980; //ok
+    const BIRTHYEAR = 1980;  //Error: is missing type
+
+
+    //When creating a constants it is good to writte it fully in uppercase it is not obligatory but good practice
+
 }
