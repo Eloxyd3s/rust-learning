@@ -79,4 +79,68 @@ n main(){
 
     //When creating a constants it is good to writte it fully in uppercase it is not obligatory but good practice
 
+ /* Arithmetic Operators:
+    + Addition
+    - Subtraction
+    * Multiplication
+    / Division
+    % Modulus (remainder)
+    */
+
+    //Example:
+
+fn main(){
+    let add = 5 + 3; //Addition
+    let sub = 10 - 4; //Subtraction
+    let mul = 6 * 2; //Multiplication
+    let div = 12 / 3; //Division
+    let rem = 10 % 3; //Modulus
+
+    println!("Addition: {}", add);
+    println!("Subtraction: {}", sub);
+    println!("Multiplication: {}", mul);
+    println!("Division: {}", div);
+    println!("Modulus: {}", rem);
+    }
+
+
+
+    /* operators:
+    = Assignment
+   += Addition Assignment
+   -= Subtraction Assignment
+   *= Multiplication Assignment
+   /= Division Assignment
+   %= Modulus Assignment
+    
+    EXAMPLES:
+
+    X = 5; //Assignment
+    X += 3; //Addition Assignment (X = X + 3)
+    X -= 2; //Subtraction Assignment (X = X - 2)
+    X *= 4; //Multiplication Assignment (X = X * 4)
+    X /= 2; //Division Assignment (X = X / 2)
+    X %= 3; //Modulus Assignment (X = X % 3)
+    */
+
+    fn main() {
+        let mut x = 10; //Assignment
+        println!("Initial value of x: {}", x);
+
+        x += 3; //Addition Assignment
+        println!("After addition assignment (x += 3): {}", x);
+
+        x -= 2; //Subtraction Assignment
+        println!("After subtraction assignment (x -= 2): {}", x);
+
+        x *= 4; //Multiplication Assignment
+        println!("After multiplication assignment (x *= 4): {}", x);
+
+        x /= 2; //Division Assignment
+        println!("After division assignment (x /= 2): {}", x);
+
+        x %= 3; //Modulus Assignment
+        println!("After modulus assignment (x %= 3): {}", x);
+    }
+
 }
